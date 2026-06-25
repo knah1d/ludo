@@ -1,0 +1,13 @@
+.die {
+  display: block;
+}
+
+.face {
+  fill: #f5f0e8;
+  stroke: #d0c8b0;
+  stroke-width: 3;
+}
+
+.pip {
+  fill: #1a1a2e;
+}

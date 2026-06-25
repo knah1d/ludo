@@ -1,0 +1,58 @@
+.cell {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid rgba(0, 0, 0, 0.15);
+  overflow: hidden;
+}
+
+.track {
+  background: #f5f0e8;
+}
+
+.track-safe {
+  background: #f5f0e8;
+}
+
+.home-column {
+  background: #f5f0e8;
+}
+
+.center {
+  background: #2a2a4a;
+}
+
+.blank {
+  background: transparent;
+  border-color: transparent;
+}
+
+/* Player colors */
+.color-red    { background: #e85555; }
+.color-blue   { background: #4488dd; }
+.color-green  { background: #44aa66; }
+.color-yellow { background: #ddaa22; }
+
+/* Home column inherits player color with lighter tint */
+.home-column.color-red    { background: #f4a0a0; }
+.home-column.color-blue   { background: #a0c4f4; }
+.home-column.color-green  { background: #a0e4b8; }
+.home-column.color-yellow { background: #f4d88a; }
+
+.highlighted {
+  background: rgba(255, 255, 100, 0.5) !important;
+  outline: 2px solid #f0c000;
+  outline-offset: -2px;
+}
+
+.star {
+  font-size: 60%;
+  color: #c0a000;
+  pointer-events: none;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  line-height: 1;
+}

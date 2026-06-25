@@ -1,0 +1,4 @@
+com/ludo/engine/GameEngineTest.class
+com/ludo/service/RoomServiceTest.class
+com/ludo/engine/RulesEngineTest.class
+com/ludo/engine/BoardEngineTest.class

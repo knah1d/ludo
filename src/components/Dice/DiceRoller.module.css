@@ -1,0 +1,58 @@
+.wrap {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
+.dieWrap {
+  transition: transform 0.1s;
+}
+
+.rolling {
+  animation: tumble 0.4s ease-in-out;
+}
+
+@keyframes tumble {
+  0%   { transform: rotate(0deg) scale(1); }
+  25%  { transform: rotate(90deg) scale(0.9); }
+  50%  { transform: rotate(180deg) scale(1.05); }
+  75%  { transform: rotate(270deg) scale(0.95); }
+  100% { transform: rotate(360deg) scale(1); }
+}
+
+.btn {
+  background: #e8c347;
+  color: #1a1a2e;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 28px;
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  transition: background 0.15s, transform 0.1s;
+}
+
+.btn:hover:not(:disabled) {
+  background: #f0d060;
+  transform: translateY(-1px);
+}
+
+.btn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.sixNote {
+  font-size: 11px;
+  color: #e86c6c;
+  text-align: center;
+  margin-top: 4px;
+  font-family: 'SF Mono', 'Consolas', monospace;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .rolling { animation: none; }
+  .dieWrap { transition: none; }
+  .btn     { transition: none; }
+}

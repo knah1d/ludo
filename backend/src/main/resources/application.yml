@@ -1,0 +1,12 @@
+server:
+  port: 8080
+
+ludo:
+  jwt:
+    secret: bHVkby1zZWNyZXQta2V5LWZvci1kZXZlbG9wbWVudC1vbmx5LXJlcGxhY2UtaW4tcHJvZA==
+
+spring:
+  jackson:
+    default-property-inclusion: non_null
+    mapper:
+      accept-case-insensitive-enums: true

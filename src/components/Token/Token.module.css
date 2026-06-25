@@ -1,0 +1,47 @@
+.token {
+  border-radius: 50%;
+  border: 2px solid rgba(0, 0, 0, 0.3);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: default;
+  padding: 0;
+  transition: transform 0.15s, box-shadow 0.15s;
+  flex-shrink: 0;
+}
+
+.red    { background: #e85555; }
+.blue   { background: #4488dd; }
+.green  { background: #44aa66; }
+.yellow { background: #ddaa22; }
+
+.icon {
+  width: 65%;
+  height: 65%;
+  fill: rgba(255, 255, 255, 0.8);
+}
+
+.movable {
+  cursor: pointer;
+  animation: pulse 1s ease-in-out infinite;
+}
+
+.selected {
+  box-shadow: 0 0 0 3px #fff, 0 0 0 5px currentColor;
+  transform: scale(1.1);
+}
+
+.movable:hover {
+  transform: scale(1.15);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.4);
+}
+
+@keyframes pulse {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(255, 255, 255, 0.6); }
+  50%       { box-shadow: 0 0 0 4px rgba(255, 255, 255, 0); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .movable { animation: none; }
+  .token   { transition: none; }
+}

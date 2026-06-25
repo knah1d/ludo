@@ -1,0 +1,40 @@
+.base {
+  grid-column: span 6;
+  grid-row: span 6;
+  padding: 8%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.red    { background: #e85555; }
+.blue   { background: #4488dd; }
+.green  { background: #44aa66; }
+.yellow { background: #ddaa22; }
+
+.inner {
+  background: #f5f0e8;
+  border-radius: 8px;
+  width: 80%;
+  height: 80%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.slots {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12%;
+  width: 80%;
+  height: 80%;
+}
+
+.slot {
+  border-radius: 50%;
+  background: rgba(0, 0, 0, 0.08);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  aspect-ratio: 1;
+}
